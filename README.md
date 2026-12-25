@@ -1,4 +1,4 @@
-<a href="https://discord.gg/renegaderoleplay"><img src="./assets/banner.svg" width="100%" alt="Now Entering: Xandrice. A game-style city map with streets named after Lua, TypeScript, React, Next.js, Postgres and Unity."></a>
+<a href="https://discord.gg/renegaderoleplay"><img src="./assets/banner.svg" width="100%" alt="A game-style city map with streets named after Lua, TypeScript, React, Next.js, Prisma, Postgres and Unity, and an icon for each project below."></a>
 
 <img src="./profile/stats.svg" align="right" alt="Xandrice's GitHub stats">
 
@@ -23,7 +23,7 @@ Put your own image on a weapon in ox_inventory. It survives holstering, drops an
 <a href="https://github.com/Xandrice/zone_entry_ui"><img src="./assets/blips/zone.svg" align="left" alt=""></a>
 
 [**zone_entry_ui**](https://github.com/Xandrice/zone_entry_ui) · Lua, JavaScript<br>
-The "Now Entering" popup from the banner, ready for your own server.
+Shows players the name of each zone as they cross into it.
 
 <a href="https://github.com/Xandrice/yseries_lsl"><img src="./assets/blips/letters.svg" align="left" alt=""></a>
 
