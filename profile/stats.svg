@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">GitHub so far, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 24, Total Commits  : 6302, Total PRs: 71, Total PRs Merged: 53, Total Issues: 20, Contributed to (last year): 5</desc>
+        <title id="titleId">GitHub so far, Rank: B+</title>
+        <desc id="descId">Total Stars Earned: 24, Total Commits  : 6302, Total PRs: 72, Total PRs Merged: 53, Total Issues: 20, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,12 +73,11 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 125.66370614359172;
+        stroke-dashoffset: 125.58698449046848;
       }
     }
   
   
-          
 
           
       /* Animations */
@@ -103,15 +102,9 @@
         </style>
 
         
-        <defs>
-          
-          
-        </defs>
-        
 
         <rect
           data-testid="card-bg"
-          class="card-bg"
           x="0.5"
           y="0.5"
           rx="14"
@@ -155,7 +148,7 @@
       <text class="stat  bold" x="25" y="12.5">Total Stars Earned:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="stars"
       >24</text>
@@ -170,7 +163,7 @@
       <text class="stat  bold" x="25" y="12.5">Total Commits:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="commits"
       >6.3k</text>
@@ -185,10 +178,10 @@
       <text class="stat  bold" x="25" y="12.5">Total PRs:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="prs"
-      >71</text>
+      >72</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -200,7 +193,7 @@
       <text class="stat  bold" x="25" y="12.5">Total PRs Merged:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="prs_merged"
       >53</text>
@@ -215,7 +208,7 @@
       <text class="stat  bold" x="25" y="12.5">Total Issues:</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="issues"
       >20</text>
@@ -230,7 +223,7 @@
       <text class="stat  bold" x="25" y="12.5">Contributed to (last year):</text>
       <text
         class="stat  bold"
-        x="224.01"
+        x="219.01"
         y="12.5"
         data-testid="contribs"
       >5</text>
